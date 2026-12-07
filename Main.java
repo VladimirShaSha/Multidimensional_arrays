@@ -22,7 +22,7 @@ public class Main {
                 }
             }
             print(colors);
-            System.out.println("--------------------------------------");
+
             System.out.println("Введите значение на сколько повернуть таблицу, на 90, 180 или 270 градусов. Для завершения введите end ");
             String input = scanner.nextLine();
             if (input.equals("end")) {
@@ -31,7 +31,6 @@ public class Main {
             int choice = Integer.parseInt(input);
             switch (choice) {
                 case 90:
-                    System.out.println("--------------------------------------");
                     for (int i = 0; i < SIZE; i++) {
                         for (int j = 0; j < SIZE; j++) {
                             // rotatedColors[j][SIZE - 1 - i] = colors[i][j];
@@ -43,10 +42,8 @@ public class Main {
                         }
                     }
                     print(rotatedColors);
-                    System.out.println("--------------------------------------");
                     break;
                 case 180:
-                    System.out.println("--------------------------------------");
                     for (int i = 0; i < SIZE; i++) {
                         for (int j = 0; j < SIZE; j++) {
                             rotatedColors[SIZE - 1 - i][SIZE - 1 - j] = colors[i][j];
@@ -57,10 +54,8 @@ public class Main {
                         }
                     }
                     print(rotatedColors);
-                    System.out.println("--------------------------------------");
                     break;
                 case 270:
-                    System.out.println("--------------------------------------");
                     for (int i = 0; i < SIZE; i++) {
                         for (int j = 0; j < SIZE; j++) {
                             //rotatedColors[SIZE - 1 - j][i] = colors[i][j];
@@ -72,12 +67,12 @@ public class Main {
                         }
                     }
                     print(rotatedColors);
-                    System.out.println("--------------------------------------");
                     break;
             }
         }
     }
     public static void print (int [] [] matrix){
+        System.out.println("--------------------------------------");
         for (int i = 0; i < SIZE; i++) {
             for (int j = 0; j < SIZE; j++) {
                 System.out.format("%4d", matrix[i][j]);
